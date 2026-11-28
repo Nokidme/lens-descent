@@ -1,5 +1,7 @@
 # Lawful linear optics, descent, and base-change modalities
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24616362.svg)](https://doi.org/10.5281/zenodo.24616362)
+
 Machine-checked companion to Appendix B.7.1 and Sections 8.8 and 8.9 of
 *The Computational Real: Toward a Naturalist Computational Metaphysics* (Vernon Press).
 
@@ -109,5 +111,13 @@ the check.
 
 ## Licence and citation
 
-MIT; see `LICENSE`. To cite, use `CITATION.cff` (GitHub shows a "Cite this repository"
-button), or the DOI of the archived release once it is listed here.
+MIT; see `LICENSE`.
+
+The release v1.0.0 is archived on Zenodo. To cite the exact state of the code that the
+book refers to, use the version DOI:
+
+> Witkowski, N. (2026). *Lawful linear optics, descent, and base-change modalities: a
+> formalization in Agda and Lean* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.24616363
+
+The DOI [10.5281/zenodo.24616362](https://doi.org/10.5281/zenodo.24616362) always
+resolves to the latest archived version.
