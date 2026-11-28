@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use or refer to this development, please cite it as below."
+type: software
+title: "Lawful linear optics, descent, and base-change modalities: a formalization in Agda and Lean"
+abstract: "Machine-checked proofs, in a 1-categorical setting, that lawful optics in a closed monoidal category have constant complement, that they are the (co)algebras of base-change modalities along a map with a section, and of related results on gauge invariance, composition, pointer coactions and unitarity. Companion to The Computational Real (Vernon Press)."
+authors:
+  - family-names: Witkowski
+    given-names: Nikodem
+version: 1.0.0
+date-released: 2026-11-27
+license: MIT
+repository-code: "https://github.com/Nokidme/lens-descent"
+keywords:
+  - Agda
+  - Lean
+  - optics
+  - lenses
+  - descent
+  - category theory

@@ -1,0 +1,3 @@
+name: lens-descent
+depend: standard-library-2.0 agda-categories
+include: .
