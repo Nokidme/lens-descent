@@ -6,6 +6,7 @@ abstract: "Machine-checked proofs, in a 1-categorical setting, that lawful optic
 authors:
   - family-names: Witkowski
     given-names: Nikodem
+    orcid: "https://orcid.org/0009-0008-8241-7059"
 version: 1.0.0
 date-released: 2026-11-27
 license: MIT
